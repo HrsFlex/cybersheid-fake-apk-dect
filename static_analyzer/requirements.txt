@@ -1,0 +1,9 @@
+redis==5.0.1
+psycopg2-binary==2.9.9
+minio==7.2.0
+androguard==3.4.0a1
+lxml==4.9.3
+networkx==3.2.1
+matplotlib==3.8.2
+numpy==1.24.3
+python-dotenv==1.0.0
